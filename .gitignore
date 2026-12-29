@@ -1,0 +1,6 @@
+tools/flowers.svg
+tools/flowers.png
+*.tar
+*.zip
+.DS_Store
+.env*

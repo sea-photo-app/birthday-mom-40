@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#260d1c">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Мамочка, с 40-летием!</title>
+<link rel="icon" href="seal.webp">
+<link rel="preload" href="fonts/cormorant-garamond-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/manrope-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="photos.js"></script>
+<script defer src="script.js"></script>
+</head>
+<body>
+<div class="stage" aria-hidden="true"><div class="glow"></div><div class="flowers west"></div><div class="flowers east"></div><div id="specks"></div></div>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="1.5" y="4.5" width="21" height="15" rx="3"/><path d="m2.4 6.3 8.4 6.2q1.2.9 2.4 0l8.4-6.2"/></symbol>
+<symbol id="heart" viewBox="0 0 32 32"><path d="M16 28C13 24 2 19 2 10.5C2 3 11.5 1 16 8.8C20.5 1 30 3 30 10.5C30 19 19 24 16 28Z"/></symbol>
+</defs></svg>
+<main>
+<section id="intro" class="scene">
+<h1 tabindex="-1">Мамочка, <em>с 40-летием!</em></h1>
+<div class="rule" aria-hidden="true"><svg><use href="#heart"/></svg></div>
+<div class="copy">
+<p>Сегодня у самого родного и любимого человека — день рождения! Я хочу пожелать тебе самого главного: крепкого здоровья, огромного счастья и исполнения всех желаний.</p>
+<p>40 лет — это красивый возраст: ты мудрая, сильная и самая лучшая мама на свете. Пусть в твоей жизни будет как можно больше радостных дней, улыбок и тёплых моментов. Пусть каждый день приносит что-то хорошее и дарит тебе поводы улыбаться.</p>
+<p>Спасибо тебе за твою заботу, доброту и любовь. Я очень горжусь тем, что ты — моя мама!</p>
+<p>Пусть сбудется всё, о чём ты мечтаешь. Я тебя очень сильно люблю!</p>
+</div>
+<button class="glass" data-page="mailbox"><svg aria-hidden="true"><use href="#mail"/></svg>Пожелания</button>
+</section>
+<section id="mailbox" class="scene" hidden>
+<h2 tabindex="-1">Пожелания</h2>
+<p id="hint" aria-live="polite">Открой любой конверт</p>
+<div class="letters"></div>
+<button class="glass" id="finish" data-page="final" hidden>К финалу</button>
+<button class="glass subtle" data-page="intro">К поздравлению</button>
+</section>
+<section id="read" class="scene" hidden>
+<article tabindex="-1" aria-label="Письмо">
+<img class="picture" width="1170" height="1560" hidden alt="">
+<img class="mark" alt="" src="seal.webp">
+<p id="wish"></p>
+<div class="rule" aria-hidden="true"><svg><use href="#heart"/></svg></div>
+</article>
+<button class="glass" id="next" data-page="mailbox">К конвертам</button>
+<button class="glass subtle" id="more" data-page="mailbox" hidden>К конвертам</button>
+</section>
+<section id="final" class="scene" hidden>
+<div class="finalArt" aria-hidden="true"><img src="seal.webp" alt=""></div>
+<h2 tabindex="-1">С днём <em>рождения!</em></h2>
+<div class="rule" aria-hidden="true"><svg><use href="#heart"/></svg></div>
+<button class="glass" data-page="mailbox">Перечитать письма</button>
+<button class="glass subtle" data-page="intro">К поздравлению</button>
+</section>
+</main>
+<template id="folds">
+<span class="envelope" aria-hidden="true">
+<span class="inside paper"></span>
+<span class="flap"><span class="paper"></span></span>
+<span class="insert paper"></span>
+<span class="sides paper"></span>
+<span class="pocket"><span class="paper"></span></span>
+<span class="seal"></span>
+</span>
+</template>
+</body></html>
